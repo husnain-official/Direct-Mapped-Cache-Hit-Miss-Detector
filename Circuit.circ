@@ -160,11 +160,9 @@
       <a name="facing" val="west"/>
     </comp>
     <comp lib="7" loc="(1790,120)" name="74192">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(1790,320)" name="74192">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(1900,1180)" name="74151">
@@ -172,11 +170,9 @@
       <a name="facing" val="west"/>
     </comp>
     <comp lib="7" loc="(2000,120)" name="7447">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(2000,320)" name="7447">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(2180,1180)" name="74151">
@@ -188,11 +184,9 @@
       <a name="facing" val="west"/>
     </comp>
     <comp lib="7" loc="(2660,1460)" name="7485">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(470,880)" name="74138">
-      <a name="ShowInternalStructure" val="true"/>
       <a name="VccGndPorts" val="true"/>
     </comp>
     <comp lib="7" loc="(830,1100)" name="7474">
