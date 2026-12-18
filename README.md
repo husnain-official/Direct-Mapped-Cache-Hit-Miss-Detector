@@ -49,9 +49,9 @@ The diagram shows the complete circuit as simulated in Logisim-evolution v5.0.0.
 
 The physical prototype was built across **seven breadboards** mounted on a clipboard using 26 ICs (10 types), 14 indicator LEDs, and two common-cathode seven-segment displays powered from a 5 V supply.
 
-![Hardware prototype on seven breadboards](assets\Physical-Implementation-Images\overview.jpg)
+![Hardware prototype on seven breadboards](assets/Physical-Implementation-Images/overview.jpg)
 
-![Counter board with HIT and MISS seven-segment displays](assets\Physical-Implementation-Images\counter-board.jpg)
+![Counter board with HIT and MISS seven-segment displays](assets/Physical-Implementation-Images/counter-board.jpg)
 
 > Replace `overview.jpg` and `counter-board.jpg` with your exact compressed filenames in `assets/physical-implementation/` (11 images total).
 
